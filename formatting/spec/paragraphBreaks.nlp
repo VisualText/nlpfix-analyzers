@@ -14,11 +14,11 @@
 
 @POST
 "para.txt" << "=================================";
-if (N("first upper",2) && AbsDiff(N("length",2),N("length",1)) > 10) {
-	N("para",2) = 1;
-	"para.txt" << " BREAK! ====> \n\t" << N("$text",1) << "\nand\n\t" << N("$text",2) << "\n";
+if (N2."first upper" && AbsDiff(N2.length,N1.length) > 10) {
+	N2.para = 1;
+	"para.txt" << " BREAK! ====> \n\t" << N1.$text << "\nand\n\t" << N2.$text << "\n";
 } else {
-	"para.txt" << "\n\t" << N("$text",1) << "\nand\n\t" << N("$text",2) << "\n";
+	"para.txt" << "\n\t" << N1.$text << "\nand\n\t" << N2.$text << "\n";
 }
 
 @RULES

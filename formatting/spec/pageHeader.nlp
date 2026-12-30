@@ -9,10 +9,10 @@
 @NODES _ROOT
 
 @POST
-S("prose") = 1;
-S("page") = N("page",1);
-S("title") = N("title",2);
-S("description") = N("description",2);
+S.prose = 1;
+S.page = N1.page;
+S.title = N2.title;
+S.description = N2.description;
 single();
 
 @RULES
@@ -22,10 +22,10 @@ _pageHeader <-
 	@@
 
 @POST
-S("prose") = 1;
-S("page") = N("page",2);
-S("title") = N("title",1);
-S("description") = N("description",1);
+S.prose = 1;
+S.page = N2.page;
+S.title = N1.title;
+S.description = N1.description;
 single();
 
 @RULES

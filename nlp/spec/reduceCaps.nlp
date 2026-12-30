@@ -9,9 +9,9 @@
 @PATH _ROOT _sentence
 
 @POST
-L("node") = pndown(N(1));
-PNCopyAttrsToCPn(N(1),L("node"));
-pnsetfired(L("node"),1);
+L.node = pndown(N1);
+PNCopyAttrsToCPn(N1,L.node);
+pnsetfired(L.node,1);
 splice(1,1);
 
 @RULES

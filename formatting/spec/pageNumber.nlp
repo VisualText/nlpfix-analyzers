@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-X("page",2) = N("$text",3);
-pnrename(X(2),"_page");
+X2.page = N3.$text;
+pnrename(X2,"_page");
 
 @RULES
 _xNIL <-

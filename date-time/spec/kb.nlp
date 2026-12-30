@@ -9,35 +9,35 @@
 @NODES _ROOT
 
 @POST
-AddDateTimeRange(N("datetimeone",1),N("datetimeone",1));
+AddDateTimeRange(N1.datetimeone,N1.datetimeone);
 @RULES
 _xNIL <-
 	_dateTimeRange
 	@@
 
 @POST
-AddDateRange(N("dateone",1),N("datetwo",1));
+AddDateRange(N1.dateone,N1.datetwo);
 @RULES
 _xNIL <-
 	_dateRange
 	@@
 
 @POST
-AddDateTime(N("date",1),N("time",1));
+AddDateTime(N1.date,N1.time);
 @RULES
 _xNIL <-
 	_dateTime
 	@@
 
 @POST
-AddDate(N(1));
+AddDate(N1);
 @RULES
 _xNIL <-
 	_date
 	@@
 
 @POST
-AddTime(N(1));
+AddTime(N1);
 @RULES
 _xNIL <-
 	_time

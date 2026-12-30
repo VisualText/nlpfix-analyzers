@@ -8,7 +8,7 @@
 
 @CODE
 
-G("sentences") = getconcept(findroot(),"sentences");
-G("document") = getconcept(findroot(),"document");
+G.sentences = getconcept(findroot(),"sentences");
+G.document = getconcept(findroot(),"document");
 
 @@CODE

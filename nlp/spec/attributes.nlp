@@ -15,8 +15,8 @@
 <2,2> vareq("root","finish");
 
 @POST
-S("degree") = N("type",4);
-S("gender") = N("gender",3);
+S.degree = N4.type;
+S.gender = N3.gender;
 single();
 
 @RULES
@@ -34,8 +34,8 @@ _attribute <-
 <1,1> vareq("organization","cause");
 
 @POST
-S("title") = N("$text",2);
-S("organization") = N("$text",4);
+S.title = N2.$text;
+S.organization = N4.$text;
 single();
 
 @RULES
@@ -54,9 +54,9 @@ _attribute <-
 <3,3> vareq("computer","software");
 	
 @POST
-S("authorship") = N("$text",1);
-S("work") = N("$text",3);
-S("type") = "person";
+S.authorship = N1.$text;
+S.work = N3.$text;
+S.type = "person";
 single();
 
 @RULES
@@ -70,7 +70,7 @@ _attribute <-
 # from Brazil
 ###############################################
 @POST
-S("country") = N("$text",2);
+S.country = N2.$text;
 single();
 
 @RULES
@@ -83,8 +83,8 @@ _attribute <-
 # two programmers
 ###############################################
 @POST
-S("number") = N("value",1);
-S("occupation") = N("root",2);
+S.number = N1.value;
+S.occupation = N2.root;
 single();
 
 @RULES
@@ -100,7 +100,7 @@ _attribute <-
 <1,1> var("prepositions");
 
 @POST
-S("organization") = N("$text",2);
+S.organization = N2.$text;
 single();
 
 @RULES

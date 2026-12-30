@@ -12,7 +12,7 @@
 <1,1> var("conjunction");
 
 @POST
-MarkConjunctions(N(1));
+MarkConjunctions(N1);
 
 @RULES
 _xNIL <-

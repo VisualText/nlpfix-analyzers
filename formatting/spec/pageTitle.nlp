@@ -9,9 +9,9 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_pageTitle");
-X("title",2) = N("$text",2);
-X("description",2) = N("$text",5);
+pnrename(X2,"_pageTitle");
+X2.title = N2.$text;
+X2.description = N5.$text;
 group(2,2,"_title");
 group(5,5,"_description");
 

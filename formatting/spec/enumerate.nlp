@@ -13,7 +13,7 @@
 <2,2> varz("enum");
 
 @POST
-S("enum") = N("enum",1);
+S.enum = N1.enum;
 single();
 
 @RULES
