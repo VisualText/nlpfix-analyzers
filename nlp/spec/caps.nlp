@@ -10,8 +10,8 @@
 
 ### David de Hilster  #########################
 @POST
-S("con") = getconcept(G("caps"),phrasetext());
-addconval(S("con"),"sent",X("con",2));
+S.con = getconcept(G.caps,phrasetext());
+addconval(S.con,"sent",X2.con);
 single();
 
 @RULES
@@ -23,8 +23,8 @@ _cap <-
 
 ###############################################
 @POST
-S("con") = getconcept(G("caps"),phrasetext());
-addconval(S("con"),"sent",X("con",2));
+S.con = getconcept(G.caps,phrasetext());
+addconval(S.con,"sent",X2.con);
 single();
 
 @RULES

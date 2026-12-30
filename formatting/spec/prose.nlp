@@ -9,10 +9,10 @@
 @NODES _ROOT
 
 @POST
-if ((N("words") == N("lower") && N("words") > 2) ||
-	(N("words") >= 5 && N("lower") >= 5)) {
+if ((N.words == N.lower && N.words > 2) ||
+	(N.words >= 5 && N.lower >= 5)) {
 
-	N("prose") = 1;
+	N.prose = 1;
 }
 
 @RULES

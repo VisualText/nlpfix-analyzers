@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-S("date") = N(1);
-S("time") = N(3);
+S.date = N1;
+S.time = N3;
 single();
 
 @RULES
@@ -21,8 +21,8 @@ _dateTime <-
 	@@
 
 @POST
-S("date") = N(3);
-S("time") = N(1);
+S.date = N3;
+S.time = N1;
 single();
 
 @RULES

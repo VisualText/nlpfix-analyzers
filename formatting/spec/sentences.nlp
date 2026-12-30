@@ -9,8 +9,8 @@
 @NODES _prose _enumerateBlock _colonBlock
 
 @POST
-S("con") = MakeCountConPad(G("sentences"),"sentence",3);
-addstrval(S("con"),"text",N("$text",1));
+S.con = MakeCountConPad(G.sentences,"sentence",3);
+addstrval(S.con,"text",N1.$text);
 single();
 
 @RULES

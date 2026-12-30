@@ -9,7 +9,7 @@
 @NODES _sentence
 
 @POST
-PersonAttributes(N(1),N(4));
+PersonAttributes(N1,N4);
 single();
 
 @RULES
@@ -21,7 +21,7 @@ _personAttrs <-
 	@@
 
 @POST
-PersonAttributes(N(1),N(2));
+PersonAttributes(N1,N2);
 single();
 
 @RULES

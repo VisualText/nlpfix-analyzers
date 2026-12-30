@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-if (N("words") == N("upper") && N("words") > 2) {
+if (N.words == N.upper && N.words > 2) {
 	single();
 }
 

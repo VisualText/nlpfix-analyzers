@@ -9,22 +9,22 @@
 @PATH _ROOT _sentence _cap
 
 @POST
-L("cap con") = X("con",3);
-L("type") = "other";
+L."cap con" = X3.con;
+L.type = "other";
 
-if (N("pessoa",1)) { 
-	IncrementCount(L("cap con"),"person");
-	PNIncrement(X(3),"person");
+if (N1.pessoa) { 
+	IncrementCount(L."cap con","person");
+	PNIncrement(X3,"person");
 }
-if (N("organization",1) == "school") {
-	IncrementCount(L("cap con"),"school");
-	PNIncrement(X(3),"school");
+if (N1.organization == "school") {
+	IncrementCount(L."cap con","school");
+	PNIncrement(X3,"school");
 }
-if (N("organization",1) == "cause") {
-	IncrementCount(L("cap con"),"cause");
-	PNIncrement(X(3),"cause");
+if (N1.organization == "cause") {
+	IncrementCount(L."cap con","cause");
+	PNIncrement(X3,"cause");
 }
-AddTreeID(L("cap con"),X(3));
+AddTreeID(L."cap con",X3);
 
 @RULES
 _xNIL <-

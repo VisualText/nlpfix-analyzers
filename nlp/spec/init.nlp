@@ -8,8 +8,8 @@
 
 @CODE
 
-G("article") = getconcept(findroot(),"article");
-G("caps") = getconcept(findroot(),"caps");
-G("people") = getconcept(findroot(),"people");
+G.article = getconcept(findroot(),"article");
+G.caps = getconcept(findroot(),"caps");
+G.people = getconcept(findroot(),"people");
 
 @@CODE

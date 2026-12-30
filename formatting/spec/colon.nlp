@@ -13,8 +13,8 @@
 <2,2> varz("colon");
 
 @POST
-S("colon") = N("colon",1);
-S("text") = N("text",1);
+S.colon = N1.colon;
+S.text = N1.text;
 single();
 
 @RULES

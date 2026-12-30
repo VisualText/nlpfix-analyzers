@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("con") = MakeCountCon(G("article"),"sentence");
-addstrval(S("con"),"text",N("$text",1));
+S.con = MakeCountCon(G.article,"sentence");
+addstrval(S.con,"text",N1.$text);
 single();
 
 @RULES

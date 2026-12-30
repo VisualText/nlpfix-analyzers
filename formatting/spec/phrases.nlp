@@ -9,7 +9,7 @@
 @PATH _ROOT _prose
 
 @POST
-ProcessPhrases(N(1));
+ProcessPhrases(N1);
 
 @RULES
 _xNIL <-

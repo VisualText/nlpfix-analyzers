@@ -14,8 +14,8 @@
 <1,1> varz("page");
 
 @POST
-if (N("words",1) == N("lower",1))
-	N("prose",1) = 1;
+if (N1.words == N1.lower)
+	N1.prose = 1;
 
 @RULES
 _xNIL <-
